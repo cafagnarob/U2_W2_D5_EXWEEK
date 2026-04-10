@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <title>Netflix</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body class="bg-black">
+    <header>
+      <!-- inizio navbar -->
+      <nav class="navbar navbar-expand-lg bg-black text-light pe-3">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img
+              src="./Netflix-assets/assets/netflix_logo.png"
+              width="100px"
+              alt="logo"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="text-light nav-link active"
+                  aria-current="page"
+                  href="#"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="text-light nav-link" href="#">TV Show</a>
+              </li>
+              <li class="nav-item">
+                <a class="text-light nav-link" href="#">Movies</a>
+              </li>
+              <li class="nav-item">
+                <a class="text-light nav-link" href="#">Recently Added</a>
+              </li>
+              <li class="nav-item">
+                <a class="text-light nav-link" href="#">My list</a>
+              </li>
+            </ul>
+            <form
+              class="d-flex align-items-center justify-content-end"
+              role="search"
+            >
+              <button class="btn btn-outline text-white" type="submit">
+                <ion-icon name="search"></ion-icon>
+              </button>
+              <button class="btn text-light fw-bold btn-outline" type="submit">
+                kids
+              </button>
+              <button class="btn btn-outline text-white" type="submit">
+                <ion-icon name="notifications"></ion-icon>
+              </button>
+              <!-- inizio dropdown -->
+              <li class="nav-item dropdown list-unstyled ms-2">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <img
+                    class=""
+                    src="./Netflix-assets/assets/kids_icon.png"
+                    width="40px"
+                    alt="kids_icon"
+                  />
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end mt-3">
+                  <li><a class="dropdown-item" href="#">Settings</a></li>
+                  <li><a class="dropdown-item" href="#">Profile</a></li>
+                  <li><a class="dropdown-item" href="#">Account</a></li>
+                  <li><a class="dropdown-item" href="#">Assistence</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Log out</a>
+                  </li>
+                </ul>
+              </li>
+              <!-- fine dropdown -->
+            </form>
+          </div>
+        </div>
+      </nav>
+      <!-- fine navbar -->
+    </header>
+    <main class="pb-5">
+      <!-- inizio sezione hero -->
+      <div class="container-fluid m-2 pe-5">
+        <div class="row">
+          <div class="col d-flex">
+            <div class="col clo-2 d-flex align-items-center">
+              <h1>TV SHOW</h1>
+
+              <!-- inizio dropdown -->
+              <div class="dropdown ps-5">
+                <button
+                  class="btn bg-transparent border-1 border-light rounded-0 dropdown-toggle"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Genres
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Horror</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Crime</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Kids</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Fantasy</a>
+                  </li>
+                </ul>
+              </div>
+              <!-- fine dropdown -->
+            </div>
+            <div class="d-flex align-items-center">
+              <!-- inizio btn -->
+              <button
+                class="btn btn-outline-light text-white rounded-0 px-4"
+                type="submit"
+              >
+                <ion-icon name="menu"></ion-icon>
+              </button>
+              <button
+                class="btn btn-outline-light text-white rounded-0 px-4"
+                type="submit"
+              >
+                <ion-icon name="grid"></ion-icon>
+              </button>
+              <!-- fine btn -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- fine sezione hero -->
+      <!-- inizio sezione carosello 1 -->
+      <!-- Inizio sezione Carosello 1 -->
+      <div class="container-fluid px-4 py-2">
+        <h3>Trending Now</h3>
+        <div id="carouselExample" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="cointainer-fluid">
+                <div class="row g-1">
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media0.webp"
+                      class="d-block w-100"
+                      alt="movie0"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media1.jpg"
+                      class="d-block w-100"
+                      alt="movie1"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media2.webp"
+                      class="d-block w-100"
+                      alt="movie2"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media3.webp"
+                      class="d-block w-100"
+                      alt="movie3"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media4.jpg"
+                      class="d-block w-100"
+                      alt="movie4"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media5.webp"
+                      class="d-block w-100"
+                      alt="movie5"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- fine C1 -->
+            <!-- inizio C1.2 -->
+            <div class="carousel-item">
+              <div class="cointainer-fluid">
+                <div class="row g-1">
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media6.jpg"
+                      class="d-block w-100"
+                      alt="movie6"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media7.webp"
+                      class="d-block w-100"
+                      alt="movie7"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media8.webp"
+                      class="d-block w-100"
+                      alt="movie8"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media9.jpg"
+                      class="d-block w-100"
+                      alt="movie9"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media10.jpg"
+                      class="d-block w-100"
+                      alt="movie10"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media11.jpg"
+                      class="d-block w-100"
+                      alt="movie11"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- fine C1.2 -->
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <!-- Fine sezione Carosello 1 -->
+      <!-- Inizio sezione Carosello 2 -->
+      <div class="container-fluid px-4 py-2">
+        <h3>Watch It Again</h3>
+        <!-- inizio C2 -->
+        <div id="carouselExample2" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="cointainer-fluid">
+                <div class="row g-1">
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media12.jpg"
+                      class="d-block w-100"
+                      alt="movie12"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media13.jpg"
+                      class="d-block w-100"
+                      alt="movie13"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media14.webp"
+                      class="d-block w-100"
+                      alt="movie14"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media15.jpg"
+                      class="d-block w-100"
+                      alt="movie15"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media16.webp"
+                      class="d-block w-100"
+                      alt="movie16"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media17.jpg"
+                      class="d-block w-100"
+                      alt="movie17"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- fine C2-->
+            <!-- inizio C2.2  -->
+            <div class="carousel-item">
+              <div class="cointainer-fluid">
+                <div class="row g-1">
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media18.jpg"
+                      class="d-block w-100"
+                      alt="movie18"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media19.webp"
+                      class="d-block w-100"
+                      alt="movie19"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media20.jpg"
+                      class="d-block w-100"
+                      alt="movie20"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media21.webp"
+                      class="d-block w-100"
+                      alt="movie21"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media22.webp"
+                      class="d-block w-100"
+                      alt="movie22"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media23.webp"
+                      class="d-block w-100"
+                      alt="movie23"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- fine C2.2 -->
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample2"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample2"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <!-- Fine sezione Carosello 2 -->
+      <!-- Inizio sezione Carosello 3 -->
+      <div class="container-fluid px-4 py-2">
+        <h3>Watch It Again</h3>
+        <!-- inizio C3 -->
+        <div id="carouselExample3" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="cointainer-fluid">
+                <div class="row g-1">
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media24.jpg"
+                      class="d-block w-100"
+                      alt="movie24"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media25.webp"
+                      class="d-block w-100"
+                      alt="movie25"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media26.webp"
+                      class="d-block w-100"
+                      alt="movie26"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media27.jpg"
+                      class="d-block w-100"
+                      alt="movie27"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media28.jpg"
+                      class="d-block w-100"
+                      alt="movie28"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media29.jpg"
+                      class="d-block w-100"
+                      alt="movie29"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- fine C3 -->
+            <!-- fine C3.2 -->
+            <div class="carousel-item">
+              <div class="cointainer-fluid">
+                <div class="row g-1">
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media30.jpg"
+                      class="d-block w-100"
+                      alt="movie30"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media31.webp"
+                      class="d-block w-100"
+                      alt="movie31"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media32.jpg"
+                      class="d-block w-100"
+                      alt="movie32"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media0.webp"
+                      class="d-block w-100"
+                      alt="movie0"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media1.jpg"
+                      class="d-block w-100"
+                      alt="movie1"
+                    />
+                  </div>
+                  <div class="col-6 col-md-4 col-lg-2">
+                    <img
+                      src="./Netflix-assets/assets/media/media2.webp"
+                      class="d-block w-100"
+                      alt="movie2"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- fine C3.2 -->
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExample3"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExample3"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <!-- Fine sezione Carosello 3 -->
+    </main>
+    <footer>
+      <div class="container-fluid d-flex justify-content-center pt-5">
+        <div class="row">
+          <div class="col col-12">
+            <div id="icon_footer">
+              <!-- icone facebook -->
+              <svg
+                class="me-2"
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fill="#808080"
+                  fill-rule="evenodd"
+                  d="M18.896 0H1.104C.494 0 0 .494 0 1.104v17.792C0 19.506.494 20 1.104 20h9.578v-7.745H8.076V9.237h2.606V7.01c0-2.584 1.578-3.99 3.883-3.99c1.104 0 2.052.082 2.329.119v2.7h-1.598c-1.254 0-1.496.596-1.496 1.47v1.927h2.989l-.39 3.018h-2.6V20h5.097c.61 0 1.104-.494 1.104-1.104V1.104C20 .494 19.506 0 18.896 0Z"
+                />
+              </svg>
+              <!-- icona instagram -->
+              <svg
+                class="mx-2"
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 42 42"
+              >
+                <path
+                  fill="#808080"
+                  d="M8.53 21.5c0 6.609 5.36 11.971 11.97 11.971c6.609 0 11.971-5.361 11.971-11.971c0-1.04.029-2 .029-3h3v15c0 1.98-1.02 3-3 3h-25c-1.98 0-3-1.02-3-3v-15h4c0 1 .03 1.96.03 3zM.5 6.68v29.64c0 3.369 1.81 5.18 5.18 5.18h29.64c3.369 0 5.18-1.811 5.18-5.18V6.68c0-3.369-1.811-5.18-5.18-5.18H5.68C2.31 1.5.5 3.311.5 6.68zM12.56 21.5c0-4.39 3.55-7.939 7.94-7.939a7.932 7.932 0 0 1 7.939 7.939a7.931 7.931 0 0 1-7.939 7.939a7.932 7.932 0 0 1-7.94-7.939zM29.5 8c0-.83.67-1.5 1.5-1.5h3c.83 0 1.5.67 1.5 1.5v3c0 .83-.67 1.5-1.5 1.5h-3c-.83 0-1.5-.67-1.5-1.5V8z"
+                />
+              </svg>
+              <!-- icona X -->
+              <svg
+                class="mx-2"
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 432 384"
+              >
+                <path
+                  fill="#808080"
+                  d="M383 105v11q0 45-16.5 88.5t-47 79.5t-79 58.5T134 365q-73 0-134-39q10 1 21 1q61 0 109-37q-29-1-51.5-18T48 229q8 2 16 2q12 0 23-4q-30-6-50-30t-20-55v-1q19 10 40 11q-39-27-39-73q0-24 12-44q33 40 79.5 64T210 126q-2-10-2-20q0-36 25.5-61.5T295 19q38 0 64 27q30-6 56-21q-10 31-39 48q27-3 51-13q-18 26-44 45z"
+                />
+              </svg>
+              <!-- icone Youtube -->
+              <svg
+                class="mx-2"
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 1024 768"
+              >
+                <path
+                  fill="#808080"
+                  d="M928 736q-222 32-416 32q-86 0-190-8t-165-16l-61-8q-27-5-47.5-37.5t-30-78.5t-14-86T0 461V307Q0 52 96 32Q318 0 512 0q86 0 190 8t165 16l61 8q29 4 49.5 36.5T1007 148t13 86t4 73v154q0 36-3 73t-12 85t-30 80t-51 37zM693 359L431 199q-11-10-29-5.5T384 208v352q0 11 18 15t29-6l262-160q11-10 11-25t-11-25z"
+                />
+              </svg>
+            </div>
+          </div>
+          <div
+            class="col col-6 col-md-3"
+            style="font-size: 10px; line-height: 20px"
+          >
+            <div id="list_sevice">
+              <ul class="list-unstyled text-secondary">
+                <li>Audio and Subtitles</li>
+                <li>Media Canter</li>
+                <li>Privacy</li>
+                <li>Contact Us</li>
+              </ul>
+            </div>
+          </div>
+          <div
+            class="col col-6 col-md-3"
+            style="font-size: 10px; line-height: 20px"
+          >
+            <div id="list_sevice_2">
+              <ul class="list-unstyled text-secondary">
+                <li>Audio Description</li>
+                <li>Investor Relation</li>
+                <li>Legal Notices</li>
+              </ul>
+            </div>
+          </div>
+          <div
+            class="col col-6 col-md-3"
+            style="font-size: 10px; line-height: 20px"
+          >
+            <div id="list_sevice_3">
+              <ul class="list-unstyled text-secondary">
+                <li>Help Center</li>
+                <li>Jobs</li>
+                <li>Cookie Preferences</li>
+              </ul>
+            </div>
+          </div>
+          <div
+            class="col col-6 col-md-3"
+            style="font-size: 10px; line-height: 20px"
+          >
+            <div id="list_sevice_4">
+              <ul class="list-unstyled text-secondary">
+                <li>Gift Card</li>
+                <li>Terms of Use</li>
+                <li>Corporate Information</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col col-12">
+            <button
+              style="font-size: 10px; line-height: 20px"
+              class="btn text-secondary btn-outline-secondary rounded-0"
+              type="submit"
+            >
+              Service Code
+            </button>
+
+            <p
+              style="font-size: 10px; line-height: 20px"
+              class="text-secondary"
+            >
+              &copy 1997-2019 Netflix, Inc.{}
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://unpkg.com/ionicons@4.1.2/dist/ionicons.js"></script>
+  </body>
+</html>
