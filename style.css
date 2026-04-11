@@ -1,0 +1,8 @@
+.btn:hover {
+  color: black !important;
+  background-color: white !important;
+}
+
+.film:hover {
+  transform: scale(1.2);
+}

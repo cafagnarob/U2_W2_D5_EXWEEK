@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <title>Settings</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg bg-black text-light pe-3">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="./index.html">
+            <img
+              src="./Netflix-assets/assets/netflix_logo.png"
+              width="100px"
+              alt="logo"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="text-light nav-link active"
+                  aria-current="page"
+                  href="#"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="text-light nav-link" href="#">TV Show</a>
+              </li>
+              <li class="nav-item">
+                <a class="text-light nav-link" href="#">Movies</a>
+              </li>
+              <li class="nav-item">
+                <a class="text-light nav-link" href="#">Recently Added</a>
+              </li>
+              <li class="nav-item">
+                <a class="text-light nav-link" href="#">My list</a>
+              </li>
+            </ul>
+            <form
+              class="d-flex align-items-center justify-content-end"
+              role="search"
+            >
+              <button class="btn btn-outline text-white" type="submit">
+                <ion-icon name="search"></ion-icon>
+              </button>
+              <button class="btn text-light fw-bold btn-outline" type="submit">
+                kids
+              </button>
+              <button class="btn btn-outline text-white" type="submit">
+                <ion-icon name="notifications"></ion-icon>
+              </button>
+              <!-- inizio dropdown -->
+              <li class="nav-item dropdown list-unstyled ms-2">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <img
+                    class=""
+                    src="./Netflix-assets/assets/kids_icon.png"
+                    width="40px"
+                    alt="kids_icon"
+                  />
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end mt-3">
+                  <li><a class="dropdown-item" href="#">Settings</a></li>
+                  <li>
+                    <a class="dropdown-item" href="./edit-profile-new.html"
+                      >Profile</a
+                    >
+                  </li>
+                  <li><a class="dropdown-item" href="#">Account</a></li>
+                  <li><a class="dropdown-item" href="#">Assistence</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#">Log out</a>
+                  </li>
+                </ul>
+              </li>
+              <!-- fine dropdown -->
+            </form>
+          </div>
+        </div>
+      </nav>
+      <!-- fine navbar -->
+    </header>
+    <main>
+      <div class="container">
+        <div class="row">
+          <div class="col-12 d-flex justify-content-center d-md-block">
+            <h1 class="mt-3">Account</h1>
+          </div>
+          <hr />
+          <div class="row">
+            <div
+              class="col-12 col-md-4 d-flex align-content-center flex-column align-items-center align-items-lg-start mb-5"
+            >
+              <h5 class="text-secondary fw-light">MEMBERSHIP & BILLING</h5>
+              <button
+                class="text-black border-0 px-4 py-2 w-50"
+                style="font-size: 0.7em; background-color: #e0e0e0"
+              >
+                Cancel Membership
+              </button>
+            </div>
+            <div class="col-12 col-md-8">
+              <div class="d-flex flex-row justify-content-between flex-wrap">
+                <p>student@strive.school</p>
+                <p class="text-primary">Change account email</p>
+              </div>
+              <div class="d-flex flex-row justify-content-between flex-wrap">
+                <p>Password: ********</p>
+                <p class="text-primary">Change password</p>
+              </div>
+              <div class="d-flex flex-row justify-content-between flex-wrap">
+                <p>Phone: 321 044 1279</p>
+                <p class="text-primary">Change phone number</p>
+              </div>
+              <hr />
+              <div class="d-flex flex-row justify-content-between flex-wrap">
+                <div class="d-flex flex-row">
+                  <ion-icon name="logo-paypal"></ion-icon>
+                  <p><strong>PayPal</strong> admin@strive.school</p>
+                </div>
+                <p class="text-primary">Update payment info</p>
+              </div>
+              <div class="d-flex flex-row justify-content-end flex-wrap">
+                <p class="text-primary">Billing details</p>
+              </div>
+              <hr />
+              <div class="d-flex flex-row justify-content-end flex-wrap">
+                <p class="text-primary">Redeem gift card or promo code</p>
+              </div>
+              <div class="d-flex flex-row justify-content-end flex-wrap">
+                <p class="text-primary">Where to buy gift cards</p>
+              </div>
+              <hr />
+            </div>
+          </div>
+          <div class="row d-flex flex-wrap">
+            <div class="col-4">
+              <h5 class="text-secondary fw-light">PLAN DETAILS</h5>
+            </div>
+            <div class="col-5 col-xl-2">
+              <p class="fw-bold">
+                Premium
+                <span
+                  class="fw-normal rounded-1 border border-1 border-black px-1"
+                  >ULTRA <strong>HD</strong></span
+                >
+              </p>
+            </div>
+            <div class="col-3 col-xl-6 d-flex justify-content-end flex-wrap">
+              <p class="text-primary">Change plan</p>
+            </div>
+          </div>
+          <hr />
+          <div class="row">
+            <div class="col-4">
+              <h5 class="text-secondary fw-light">SETTINGS</h5>
+            </div>
+            <div class="col-8 d-flex flex-column align-items-end flex-wrap">
+              <p class="text-primary">Parental controls</p>
+              <p class="text-primary">Test participation</p>
+              <p class="text-primary">Manage download devices</p>
+              <p class="text-primary">Activate a device</p>
+              <p class="text-primary">Recent device streaming activity</p>
+              <p class="text-primary">Sign out of all devices</p>
+            </div>
+          </div>
+          <hr />
+          <div class="row">
+            <div class="col-4">
+              <h5 class="text-secondary fw-light">MY PROFILE</h5>
+            </div>
+            <div class="col-4">
+              <div class="d-flex flex-column d-md-block">
+                <img
+                  style="width: 40px"
+                  src="./Netflix-assets/assets/avatar.png"
+                  alt="avatar_logo"
+                />
+                <strong>Strive Student</strong>
+              </div>
+            </div>
+            <div class="col-4 d-flex flex-column align-items-end flex-wrap">
+              <p class="text-primary">Manage profiles</p>
+              <p class="text-primary">Add profile email</p>
+            </div>
+          </div>
+        </div>
+        <div class="row d-flex flex-wrap">
+          <div class="col-4 offset-4">
+            <p class="text-primary">Language</p>
+            <p class="text-primary">Playback settings</p>
+            <p class="text-primary">Subtitle appearance</p>
+          </div>
+          <div class="col-4">
+            <p class="text-primary">Viewing activity</p>
+            <p class="text-primary">Ratings</p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer></footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
